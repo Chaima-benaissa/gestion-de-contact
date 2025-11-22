@@ -1,0 +1,25 @@
+name: contact_manager_sqflite
+description: Gestion des contacts avec Flutter + SQLite
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  sqflite: ^2.2.8
+  path_provider: ^2.0.14
+  path: ^1.8.3
+  crypto: ^3.0.2
+  intl: ^0.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
